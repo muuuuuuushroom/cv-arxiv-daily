@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.11.30
+## Updated on 2026.12.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -1361,6 +1361,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-29**|**Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API**|Xinxiao Li et.al.|[2611.39650](http://arxiv.org/abs/2611.39650)|null|
+|**2026-11-24**|**TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference**|Emirhan Bilgic et.al.|[2611.38028](http://arxiv.org/abs/2611.38028)|null|
 |**2026-11-23**|**AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video**|Aymen Mir et.al.|[2611.30777](http://arxiv.org/abs/2611.30777)|null|
 |**2026-11-23**|**LiveMirror: Real-Time Diffusion Virtual Try-On on a Consumer GPU and Its Self-Supervised Adaptation to Indian Ethnic Wear**|Jigyansha Jeevan Rout et.al.|[2611.30461](http://arxiv.org/abs/2611.30461)|null|
 |**2026-11-23**|**ToWo-VTON: Take-Off Wear-On Virtual Try-On via Topology-aware Decoupling**|Zhenchen Wan et.al.|[2611.30203](http://arxiv.org/abs/2611.30203)|null|
@@ -1458,6 +1460,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection**|Chenchen Jing et.al.|[2611.41910](http://arxiv.org/abs/2611.41910)|null|
+|**2026-11-30**|**Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation**|Xu He et.al.|[2611.41909](http://arxiv.org/abs/2611.41909)|**[link](https://github.com/KlingAIResearch/Semantic-Forcing)**|
+|**2026-11-30**|**QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers**|Nasma Chaoui et.al.|[2611.41884](http://arxiv.org/abs/2611.41884)|null|
+|**2026-11-30**|**Seen Is Set in Stone: Do LLM Agents Know When Not to Look?**|Donghua Zhang et.al.|[2611.41883](http://arxiv.org/abs/2611.41883)|null|
+|**2026-11-30**|**Vision in the Era of Agents: Toward Recursive Self-Improvement**|Dong Chen et.al.|[2611.41879](http://arxiv.org/abs/2611.41879)|null|
+|**2026-11-30**|**Millie 2: Streaming a 177-Billion-Parameter Language Model on Phones at Million-Token Context**|Ben Krause et.al.|[2611.41874](http://arxiv.org/abs/2611.41874)|null|
+|**2026-11-30**|**Perception Before Simulation: Sketch-Based Generation of Multibody Simulation Code With Vision Language Models**|Tobias Möltner et.al.|[2611.41871](http://arxiv.org/abs/2611.41871)|null|
+|**2026-11-30**|**Train Once, Transfer Where? Better Alignment Does Not Mean Better Probe Transfer**|Engin Deniz Alpman et.al.|[2611.41870](http://arxiv.org/abs/2611.41870)|null|
+|**2026-11-30**|**MExAS: Measuring Exhaustive Agentic Search**|Lyuxin David Zhang et.al.|[2611.41869](http://arxiv.org/abs/2611.41869)|null|
+|**2026-11-30**|**Harness $^2$ : Building Robotic Harnesses with a VLM Harness for Fine-Grained Manipulation**|Zekai Li et.al.|[2611.41846](http://arxiv.org/abs/2611.41846)|null|
 |**2026-11-25**|**Tracking Any Point with Agentic Visual Reasoning**|Xuweiyi Chen et.al.|[2611.34943](http://arxiv.org/abs/2611.34943)|**[link](https://github.com/UVA-Computer-Vision-Lab/agentap)**|
 |**2026-11-25**|**Can image generation help visual reasoning? An empirical study**|Xueyang Yu et.al.|[2611.34935](http://arxiv.org/abs/2611.34935)|null|
 |**2026-11-25**|**Diverse Alternative Reasoning Traces for Hard Math Problems**|Lukas Aichberger et.al.|[2611.34928](http://arxiv.org/abs/2611.34928)|null|
@@ -1778,6 +1790,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Flowsh: An Information Flow-Controlled Shell for AI Agents**|Juhee Kim et.al.|[2611.41839](http://arxiv.org/abs/2611.41839)|null|
+|**2026-11-30**|**Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?**|Dimitrios Andreakis et.al.|[2611.41807](http://arxiv.org/abs/2611.41807)|null|
+|**2026-11-30**|**Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs**|Caio Theodoro et.al.|[2611.41784](http://arxiv.org/abs/2611.41784)|null|
+|**2026-11-30**|**RoboNoid: Scaling Humanoid Intelligence through Agentic Composition and Adaptation**|Yu Bai et.al.|[2611.41507](http://arxiv.org/abs/2611.41507)|null|
+|**2026-11-30**|**SurvAIval: Measuring Self-Preservation in Multi-Turn, Tool-Using AI Agents**|Xiangdong Zhang et.al.|[2611.41440](http://arxiv.org/abs/2611.41440)|null|
+|**2026-11-30**|**SuffiCE: Densifying Supervision for Context Compaction in Agentic Reinforcement Learning with Suffix-Compatibility Estimation**|Xiangyuan Xue et.al.|[2611.41420](http://arxiv.org/abs/2611.41420)|null|
+|**2026-11-30**|**No Reset: Evaluating and Training Persistent Agents on Task Sequences**|Romain Froger et.al.|[2611.41417](http://arxiv.org/abs/2611.41417)|null|
+|**2026-11-30**|**TextCraft: A Text-Native Strategy Benchmark and Training Ground for Language Models**|Alejandro H. Artiles et.al.|[2611.41328](http://arxiv.org/abs/2611.41328)|null|
+|**2026-11-30**|**Towards Trustworthy AI Agents through Ontologies, Knowledge Graphs and Agent Memory Management. A Joint Statement from the Olympia AI Data Infrastructure Summit 2026**|Yannis Tzitzikas et.al.|[2611.41223](http://arxiv.org/abs/2611.41223)|null|
+|**2026-11-30**|**Industrial Artificial Intelligence for Seismic Signal Processing: Advances, Design Principles, and Future Directions**|Zhitong Cheng et.al.|[2611.41168](http://arxiv.org/abs/2611.41168)|null|
 |**2026-11-25**|**Attack Policy Selection can Mislead Monitor Evaluators**|Charlie Griffin et.al.|[2611.34934](http://arxiv.org/abs/2611.34934)|null|
 |**2026-11-25**|**When Every Rollout Fails: Splicing Learner-Conditioned Options into Long-Horizon Agent RL**|Haowen Hou et.al.|[2611.34777](http://arxiv.org/abs/2611.34777)|null|
 |**2026-11-25**|**AutoRSP: An AI Agent for Radar Sensing Pipeline Design**|Zhi Zheng et.al.|[2611.34754](http://arxiv.org/abs/2611.34754)|null|
@@ -2093,6 +2115,8 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-11-30**|**Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair**|Noah Frontzkowski et.al.|[2611.40698](http://arxiv.org/abs/2611.40698)|null|
+|**2026-11-28**|**GapAttack: Beyond Target Alignment in Multi-Modal Adversarial Attacks**|Maitreya Sawai et.al.|[2611.39045](http://arxiv.org/abs/2611.39045)|null|
 |**2026-11-23**|**Predictive Safety Filter for Multi-Modal Learned Policies**|Myeonggeun Jun et.al.|[2611.30239](http://arxiv.org/abs/2611.30239)|null|
 |**2026-11-16**|**Quantifying the added value of human forecaster discussions for tropical cyclone intensity prediction**|Ilia Azizi et.al.|[2611.21602](http://arxiv.org/abs/2611.21602)|null|
 |**2026-11-12**|**RADIANT: Redundancy-Aware Information Allocation for Universal Multi-Modal Fusion**|Shenghai Wu et.al.|[2611.16382](http://arxiv.org/abs/2611.16382)|null|
