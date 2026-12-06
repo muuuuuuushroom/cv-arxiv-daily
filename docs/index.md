@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.01
+## Updated on 2026.12.06
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -1460,6 +1460,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|**[link](https://github.com/chentong0/notetaker)**|
+|**2026-12-03**|**What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages**|Jaume Ivars Grimalt et.al.|[2612.06303](http://arxiv.org/abs/2612.06303)|null|
+|**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301](http://arxiv.org/abs/2612.06301)|**[link](https://github.com/Don-No7/Hack-SQL)**|
+|**2026-12-03**|**Not All Tokens Are Worth Seeing: The Role of Background Tokens in Object-Centric Video Reasoning**|Saman Motamed et.al.|[2612.06293](http://arxiv.org/abs/2612.06293)|**[link](https://github.com/insait-institute/halotok)**|
+|**2026-12-03**|**FireAnt: Efficient on-device agentic phone control**|Amir Jalalirad et.al.|[2612.06285](http://arxiv.org/abs/2612.06285)|null|
+|**2026-12-03**|**Grounding consciousness, valence, and pain in the representational dynamics of neural and artificial systems**|Shimon Edelman et.al.|[2612.06262](http://arxiv.org/abs/2612.06262)|null|
+|**2026-12-03**|**PLAIDEval: A Prompt-Level Axis-controlled Instruction Dataset for Instruction Following with Uniform Evaluation Verifiers**|Sara Rosenthal et.al.|[2612.06258](http://arxiv.org/abs/2612.06258)|null|
+|**2026-12-03**|**QAPT: Question-Aware Path Tracing for Vision-Language Models**|Jiahui Fan et.al.|[2612.06237](http://arxiv.org/abs/2612.06237)|null|
+|**2026-12-03**|**On the use and limitations of large language models in historical scholarship**|Holle Meding et.al.|[2612.06215](http://arxiv.org/abs/2612.06215)|null|
+|**2026-12-03**|**Cost-Effective Maintenance of Requirements-Test Alignment via Quantized LLMs**|Erik Lindstrand et.al.|[2612.06203](http://arxiv.org/abs/2612.06203)|null|
 |**2026-11-30**|**SelfGuard: Self-Supervised Deviation Modeling for Multi-Modal Jailbreak Detection**|Chenchen Jing et.al.|[2611.41910](http://arxiv.org/abs/2611.41910)|null|
 |**2026-11-30**|**Semantic Forcing: Unfolding Semantic Evolution for Streaming Interactive Video Generation**|Xu He et.al.|[2611.41909](http://arxiv.org/abs/2611.41909)|**[link](https://github.com/KlingAIResearch/Semantic-Forcing)**|
 |**2026-11-30**|**QFrBLiMa: a Quebec French Benchmark of Regional Linguistic Markers**|Nasma Chaoui et.al.|[2611.41884](http://arxiv.org/abs/2611.41884)|null|
@@ -1790,6 +1800,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
+|**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252](http://arxiv.org/abs/2612.06252)|null|
+|**2026-12-03**|**Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents**|Frederic Lemieux et.al.|[2612.06139](http://arxiv.org/abs/2612.06139)|null|
+|**2026-12-03**|**Cheap Date? Measuring The Cost of Agentic AI Romance Scam**|John Francis et.al.|[2612.06014](http://arxiv.org/abs/2612.06014)|null|
+|**2026-12-03**|**Large Language Models for Computational Social Science**|Fengli Xu et.al.|[2612.05848](http://arxiv.org/abs/2612.05848)|null|
+|**2026-12-03**|**A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems**|Hernan Huwyler et.al.|[2612.05774](http://arxiv.org/abs/2612.05774)|null|
+|**2026-12-03**|**Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?**|Tong Zheng et.al.|[2612.05675](http://arxiv.org/abs/2612.05675)|null|
+|**2026-12-03**|**The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale**|Diego Marcondes et.al.|[2612.05644](http://arxiv.org/abs/2612.05644)|null|
+|**2026-12-03**|**DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance**|Nils Lukas et.al.|[2612.05556](http://arxiv.org/abs/2612.05556)|null|
+|**2026-12-03**|**Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research**|Yao Wang et.al.|[2612.05529](http://arxiv.org/abs/2612.05529)|null|
 |**2026-11-30**|**Flowsh: An Information Flow-Controlled Shell for AI Agents**|Juhee Kim et.al.|[2611.41839](http://arxiv.org/abs/2611.41839)|null|
 |**2026-11-30**|**Can Small Language Models Be Fine-Tuned to Reliably Reason about Cardinal Directions?**|Dimitrios Andreakis et.al.|[2611.41807](http://arxiv.org/abs/2611.41807)|null|
 |**2026-11-30**|**Estimating the agent actions that no log recorded: six conditions for capture-recapture over incomplete logs**|Caio Theodoro et.al.|[2611.41784](http://arxiv.org/abs/2611.41784)|null|
@@ -2115,6 +2135,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-01**|**Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging**|Simon Lécluse et.al.|[2612.02201](http://arxiv.org/abs/2612.02201)|null|
 |**2026-11-30**|**Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair**|Noah Frontzkowski et.al.|[2611.40698](http://arxiv.org/abs/2611.40698)|null|
 |**2026-11-28**|**GapAttack: Beyond Target Alignment in Multi-Modal Adversarial Attacks**|Maitreya Sawai et.al.|[2611.39045](http://arxiv.org/abs/2611.39045)|null|
 |**2026-11-23**|**Predictive Safety Filter for Multi-Modal Learned Policies**|Myeonggeun Jun et.al.|[2611.30239](http://arxiv.org/abs/2611.30239)|null|
