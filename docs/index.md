@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.06
+## Updated on 2026.12.07
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -834,7 +834,7 @@ layout: default
 |**2025-12-03**|**Bifurcations of Highly Inclined Near Halo Orbits using Moser Regularization**|Chankyu Joung et.al.|[2512.03849](http://arxiv.org/abs/2512.03849)|null|
 |**2025-12-03**|**Structured Uncertainty Similarity Score (SUSS): Learning a Probabilistic, Interpretable, Perceptual Metric Between Images**|Paula Seidler et.al.|[2512.03701](http://arxiv.org/abs/2512.03701)|null|
 |**2025-12-03**|**Quantum Topological Graph Neural Networks for Detecting Complex Fraud Patterns**|Mohammad Doost et.al.|[2512.03696](http://arxiv.org/abs/2512.03696)|null|
-|**2025-12-03**|**Memory-Guided Point Cloud Completion for Dental Reconstruction**|Jianan Sun et.al.|[2512.03598](http://arxiv.org/abs/2512.03598)|null|
+|**2025-12-03**|**Memory-Guided Point Cloud Completion for Dental Reconstruction**|Jianan Sun et.al.|[2512.03598](http://arxiv.org/abs/2512.03598)|**[link](https://github.com/flyingfish118/Memory-Guided-Point-Cloud-Completion-for-Dental-Reconstruction)**|
 |**2025-12-03**|**Joint Progression Modeling (JPM): A Probabilistic Framework for Mixed-Pathology Progression**|Hongtao Hao et.al.|[2512.03475](http://arxiv.org/abs/2512.03475)|null|
 |**2025-12-03**|**World Models for Autonomous Navigation of Terrestrial Robots from LIDAR Observations**|Raul Steinmetz et.al.|[2512.03429](http://arxiv.org/abs/2512.03429)|null|
 |**2025-12-03**|**MOS: Mitigating Optical-SAR Modality Gap for Cross-Modal Ship Re-Identification**|Yujian Zhao et.al.|[2512.03404](http://arxiv.org/abs/2512.03404)|null|
