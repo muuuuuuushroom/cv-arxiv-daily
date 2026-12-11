@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.07
+## Updated on 2026.12.11
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -314,6 +314,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**DirectCrowd: Direct Clean-Target Prediction with Conditional Diffusion for Crowd Density Forecasting**|Miaogen Ling et.al.|[2612.16686](http://arxiv.org/abs/2612.16686)|null|
 |**2026-11-24**|**LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting**|Adriano D'Alessandro et.al.|[2611.33344](http://arxiv.org/abs/2611.33344)|null|
 |**2026-10-28**|**CrowdCC: Jointly Benchmarking Corruption Robustness and Deployment Quantization in Crowd Counting**|S Mahmudul Hasan et.al.|[2610.36340](http://arxiv.org/abs/2610.36340)|null|
 |**2026-10-28**|**AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark**|Ruicong Liu et.al.|[2610.31466](http://arxiv.org/abs/2610.31466)|null|
@@ -1361,6 +1362,10 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video**|Xiangyu Sai et.al.|[2612.16588](http://arxiv.org/abs/2612.16588)|null|
+|**2026-12-09**|**Morph-VTON: Morphology-aware Virtual Try-on for Individualized Garment Adaptation**|Tongze Wang et.al.|[2612.14561](http://arxiv.org/abs/2612.14561)|null|
+|**2026-12-08**|**WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On**|Mengting Chen et.al.|[2612.13700](http://arxiv.org/abs/2612.13700)|null|
+|**2026-12-04**|**SFD: Scoring Fidelity to Detail in Modern VTONs**|Link Shao et.al.|[2612.08249](http://arxiv.org/abs/2612.08249)|null|
 |**2026-11-29**|**Improving and Inspecting Cross-View Consistency in Design-Print Virtual Try-On with a General-Purpose Image Generation API**|Xinxiao Li et.al.|[2611.39650](http://arxiv.org/abs/2611.39650)|null|
 |**2026-11-24**|**TERZI: Three-dimensional Garment Generation and Retargeting via Optimization-free Inference**|Emirhan Bilgic et.al.|[2611.38028](http://arxiv.org/abs/2611.38028)|null|
 |**2026-11-23**|**AvatarAnyone: Agentic Reconstruction of Mesh-Based Layered Avatars from YouTube Video**|Aymen Mir et.al.|[2611.30777](http://arxiv.org/abs/2611.30777)|null|
@@ -1460,6 +1465,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](http://arxiv.org/abs/2612.17347)|null|
+|**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
+|**2026-12-10**|**Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?**|Jiacheng Zhu et.al.|[2612.17333](http://arxiv.org/abs/2612.17333)|null|
+|**2026-12-10**|**Cognitive Zeitgeist: Interactive Framework to map how Tools impact Humans**|Nataliya Kosmyna et.al.|[2612.17326](http://arxiv.org/abs/2612.17326)|null|
+|**2026-12-10**|**Thinking with Spatial Evidence: 3D-Grounded Evidence Learning for Video Spatial Understanding**|Deheng Zhang et.al.|[2612.17323](http://arxiv.org/abs/2612.17323)|null|
+|**2026-12-10**|**Characterising localised discreteness of disease progression in multiple sclerosis through guided perturbation**|Susanne Weber et.al.|[2612.17275](http://arxiv.org/abs/2612.17275)|null|
+|**2026-12-10**|**PipeTempo: Stagewise Accumulation for Asynchronous Pipeline-Parallel Training**|Artavazd Maranjyan et.al.|[2612.17260](http://arxiv.org/abs/2612.17260)|null|
+|**2026-12-10**|**FM-Pochi-32B: Beyond Open Weights With A Fully Open IMO-Medalist LLM to Study Emergent Math Reasoning**|Yi-Chia Chen et.al.|[2612.17241](http://arxiv.org/abs/2612.17241)|null|
+|**2026-12-10**|**Typed Plans, Lightweight Judges: Rethinking Representation and Verification in Tool-Calling Agents**|Akshat Pandey et.al.|[2612.17231](http://arxiv.org/abs/2612.17231)|null|
+|**2026-12-10**|**The Vase Test: When Honest Work Fails the Check in Robot-Use Agents**|Fred Defokue et.al.|[2612.17223](http://arxiv.org/abs/2612.17223)|null|
 |**2026-12-03**|**Learning to Learn Experiential Knowledge**|Tong Chen et.al.|[2612.06319](http://arxiv.org/abs/2612.06319)|**[link](https://github.com/chentong0/notetaker)**|
 |**2026-12-03**|**What Extra Euler Steps Reveal About Residual Networks: Feature Dynamics in Weight-Tied and Untied Stages**|Jaume Ivars Grimalt et.al.|[2612.06303](http://arxiv.org/abs/2612.06303)|null|
 |**2026-12-03**|**Agentic Policies: A Tutorial**|Benjamin A. Christie et.al.|[2612.06301](http://arxiv.org/abs/2612.06301)|**[link](https://github.com/Don-No7/Hack-SQL)**|
@@ -1800,6 +1815,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-10**|**ATLAS: Agentic ASR Tuning for Research Labor Scaling**|Masao Someki et.al.|[2612.17287](http://arxiv.org/abs/2612.17287)|null|
+|**2026-12-10**|**How AI Agents Refactor, and How We Perceive It**|Eman Abdullah AlOmar et.al.|[2612.17282](http://arxiv.org/abs/2612.17282)|null|
+|**2026-12-10**|**Intervened partial replay for multi-turn agent trajectory repair**|Hanav Modasiya et.al.|[2612.17271](http://arxiv.org/abs/2612.17271)|null|
+|**2026-12-10**|**Fine-Grained Policies for Nested Control and Scoped Data Flow in AI Agents**|Karuna Grewal et.al.|[2612.17087](http://arxiv.org/abs/2612.17087)|null|
+|**2026-12-10**|**An Autonomous AI Agent for Validating External Attack-Surface Exploitability**|Ralph Elsaghbini et.al.|[2612.17044](http://arxiv.org/abs/2612.17044)|null|
+|**2026-12-10**|**From Vibe-Coding to Verified-Coding: A Case Study in Human-Architected, AI-Assisted, Human-Audited Verification of MoE-Inference Support in nano-vLLM**|Jun Yang et.al.|[2612.16993](http://arxiv.org/abs/2612.16993)|null|
+|**2026-12-10**|**StackEvolve: Autonomous Optimization of AI Systems with Coding Agents**|Haoyu Zheng et.al.|[2612.16914](http://arxiv.org/abs/2612.16914)|null|
+|**2026-12-10**|**MemCtrl: Do users have control over their agent's memory?**|Yao Tong et.al.|[2612.16892](http://arxiv.org/abs/2612.16892)|null|
+|**2026-12-10**|**Tree-MSA: Eliminating Prefix Recomputation in Production-Scale Agent RL with MiniMax Sparse Attention**|Zihang Ma et.al.|[2612.16864](http://arxiv.org/abs/2612.16864)|null|
+|**2026-12-10**|**Understanding the Econometric Decisions of Autonomous AI Agents When Presented With Intentional and Unintentional Primes**|Scott Cunningham et.al.|[2612.16805](http://arxiv.org/abs/2612.16805)|null|
 |**2026-12-03**|**Agentic Geometric Perception**|Seokju Cho et.al.|[2612.06322](http://arxiv.org/abs/2612.06322)|null|
 |**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252](http://arxiv.org/abs/2612.06252)|null|
 |**2026-12-03**|**Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents**|Frederic Lemieux et.al.|[2612.06139](http://arxiv.org/abs/2612.06139)|null|
