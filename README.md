@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.11
+## Updated on 2026.12.15
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -369,7 +369,7 @@
 |**2026-06-12**|**Abstracting Cross-Domain Action Sequences into Interpretable Workflows**|Gaurav Verma et.al.|[2606.14654](http://arxiv.org/abs/2606.14654)|null|
 |**2026-06-12**|**When Good Verifiers Go Bad: Self-Improving VLMs Can Regress on New Tasks**|Jianzhe Lin et.al.|[2606.14629](http://arxiv.org/abs/2606.14629)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## Agent
 
@@ -389,10 +389,10 @@
 |**2026-12-03**|**Agentic Data Curation: Coding Agents Can Train Policies to Privileged-Code Success Rates**|Xinyue Zhu et.al.|[2612.06252](http://arxiv.org/abs/2612.06252)|null|
 |**2026-12-03**|**Deviant Machines 2.0: Merton's Adaptations from Conformity to Rebellion in AI Agents**|Frederic Lemieux et.al.|[2612.06139](http://arxiv.org/abs/2612.06139)|null|
 |**2026-12-03**|**Cheap Date? Measuring The Cost of Agentic AI Romance Scam**|John Francis et.al.|[2612.06014](http://arxiv.org/abs/2612.06014)|null|
-|**2026-12-03**|**Large Language Models for Computational Social Science**|Fengli Xu et.al.|[2612.05848](http://arxiv.org/abs/2612.05848)|null|
+|**2026-12-03**|**Large Language Models for Computational Social Science**|Fengli Xu et.al.|[2612.05848](http://arxiv.org/abs/2612.05848)|**[link](https://github.com/sawoodanwar/llm-text-analysis-r)**|
 |**2026-12-03**|**A Traceable, Machine-Checkable RACI Matrix for the Lifecycle of Predictive, Generative and Agentic AI Systems**|Hernan Huwyler et.al.|[2612.05774](http://arxiv.org/abs/2612.05774)|null|
-|**2026-12-03**|**Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?**|Tong Zheng et.al.|[2612.05675](http://arxiv.org/abs/2612.05675)|null|
-|**2026-12-03**|**The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale**|Diego Marcondes et.al.|[2612.05644](http://arxiv.org/abs/2612.05644)|null|
+|**2026-12-03**|**Dream-Folding-Bench: Can Coding Agents Fold Proteins on Their Own?**|Tong Zheng et.al.|[2612.05675](http://arxiv.org/abs/2612.05675)|**[link](https://github.com/zhengkid/dream-folding-bench)**|
+|**2026-12-03**|**The Post-Learning Era Has Arrived: Design of Nonlinear Imaging Operators by Mathematical Reasoning at Scale**|Diego Marcondes et.al.|[2612.05644](http://arxiv.org/abs/2612.05644)|**[link](https://github.com/dmarcondes/ai_morphologist)**|
 |**2026-12-03**|**DP-Bits: Bounding the Influence of Untrusted Data on AI Agent Planners with Priced Guidance**|Nils Lukas et.al.|[2612.05556](http://arxiv.org/abs/2612.05556)|null|
 |**2026-12-03**|**Beyond Competence: On the Delegability of Expert Work to AI Agents A Study in Clinical Research**|Yao Wang et.al.|[2612.05529](http://arxiv.org/abs/2612.05529)|null|
 |**2026-11-30**|**Flowsh: An Information Flow-Controlled Shell for AI Agents**|Juhee Kim et.al.|[2611.41839](http://arxiv.org/abs/2611.41839)|null|
@@ -702,7 +702,7 @@
 |**2026-06-15**|**User as Code: Executable Memory for Personalized Agents**|Bojie Li et.al.|[2606.16707](http://arxiv.org/abs/2606.16707)|null|
 |**2026-06-15**|**Multimodal Evaluator Preference Collapse: Cross-Modal Contagion in Self-Evolving Agents**|Zewen Liu et.al.|[2606.16682](http://arxiv.org/abs/2606.16682)|null|
 |**2026-06-15**|**The Integrator Advantage: Controlled Agentic AI for Small and Medium-Sized Companies**|Christopner Koch et.al.|[2606.16649](http://arxiv.org/abs/2606.16649)|null|
-|**2026-06-15**|**CoffeeBench: Benchmarking Long-Horizon LLM Agents in Heterogeneous Multi-Agent Economies**|Issa Sugiura et.al.|[2606.16613](http://arxiv.org/abs/2606.16613)|null|
+|**2026-06-15**|**CoffeeBench: Benchmarking Long-Horizon LLM Agents in Heterogeneous Multi-Agent Economies**|Issa Sugiura et.al.|[2606.16613](http://arxiv.org/abs/2606.16613)|**[link](https://github.com/SakanaAI/CoffeeBench)**|
 |**2026-06-15**|**When Agent Automation Becomes Profitable: Quantifying and Insuring Autonomous AI Risk through Trace-Economic Underwriting**|Binyan Xu et.al.|[2606.16465](http://arxiv.org/abs/2606.16465)|null|
 |**2026-06-15**|**LectūraAgents: A Multi-Agent Framework for Adaptive Personalized AI-Assisted Learning and Embodied Teaching**|Jaward Sesay et.al.|[2606.16428](http://arxiv.org/abs/2606.16428)|null|
 |**2026-06-12**|**Towards In Silico Cancer Therapy Design: An Agent-Based Approach for GPU-Accelerated Molecular Pathway Simulation**|Stefano Maestri et.al.|[2606.14603](http://arxiv.org/abs/2606.14603)|null|
@@ -716,7 +716,7 @@
 |**2026-06-12**|**Same-Origin Policy for Agentic Browsers**|Xilong Wang et.al.|[2606.14027](http://arxiv.org/abs/2606.14027)|**[link](https://github.com/wxl-lxw/BrowserOS-SOPGuard)**|
 |**2026-06-11**|**Minim: Privacy-Aware Minimal View for Agents via Trusted Local Sanitization**|Hexuan Yu et.al.|[2606.13949](http://arxiv.org/abs/2606.13949)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## Counting
 
@@ -748,7 +748,7 @@
 |**2026-03-25**|**Generative Adversarial Perturbations with Cross-paradigm Transferability on Localized Crowd Counting**|Alabi Mehzabin Anisha et.al.|[2603.24821](http://arxiv.org/abs/2603.24821)|null|
 |**2026-03-31**|**Granular Ball Guided Stable Latent Domain Discovery for Domain-General Crowd Counting**|Fan Chen et.al.|[2603.24106](http://arxiv.org/abs/2603.24106)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## VTON
 
@@ -813,7 +813,7 @@
 |**2026-05-02**|**SIFT-VTON: Geometric Correspondence Supervision on Cross-Attention for Virtual Try-On**|Kosuke Takemoto et.al.|[2605.01296](http://arxiv.org/abs/2605.01296)|null|
 |**2026-04-30**|**TripVVT: A Large-Scale Triplet Dataset and a Coarse-Mask Baseline for In-the-Wild Video Virtual Try-On**|Dingbao Shao et.al.|[2604.27958](http://arxiv.org/abs/2604.27958)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 ## Multi-modal
 
@@ -853,7 +853,7 @@
 |**2026-08-19**|**Pedagogical AI in Mental Health: A Tri-Stream Fine-Tuned LLM Framework for Automated Clinical Supervision and Risk Triage**|Shreeya Sharma et.al.|[2608.18438](http://arxiv.org/abs/2608.18438)|null|
 |**2026-08-15**|**PersonaDrive: Controllable Trajectory Prediction with Multi-Dimensional Driving Personas**|Chan Lee et.al.|[2608.15230](http://arxiv.org/abs/2608.15230)|null|
 |**2026-08-13**|**RbFT-Net: Rectify-Before-Fuse Temporal Radar Anchors for 4D Radar-Camera Depth Completion**|Wentao Zhao et.al.|[2608.13102](http://arxiv.org/abs/2608.13102)|null|
-|**2026-08-13**|**Paths: Prompt-aware Spatio-temporal Transformer with Hierarchical Multi-modal Fusion for RGB-Event Video Person Re-Identification**|Yakun Huo et.al.|[2608.13092](http://arxiv.org/abs/2608.13092)|null|
+|**2026-08-13**|**Paths: Prompt-aware Spatio-temporal Transformer with Hierarchical Multi-modal Fusion for RGB-Event Video Person Re-Identification**|Yakun Huo et.al.|[2608.13092](http://arxiv.org/abs/2608.13092)|**[link](https://github.com/Reflection0427/Paths)**|
 |**2026-08-11**|**FiGuRO: Intrinsic Dimension Estimation for Multi-Modal Data**|Viktoria Schuster et.al.|[2608.10857](http://arxiv.org/abs/2608.10857)|null|
 |**2026-08-10**|**UniMod: Enhancing Multi-Modal Medical Diagnosis through Cross-Modality and Within-Modality Alignment**|Zijian Gu et.al.|[2608.10316](http://arxiv.org/abs/2608.10316)|null|
 |**2026-08-05**|**Predictive Failure Detection in Network Hardware Using Thermal Imaging and Deep Learning with Sensor Fusion**|Ashly Joseph et.al.|[2608.07582](http://arxiv.org/abs/2608.07582)|null|
@@ -895,7 +895,7 @@
 |**2026-05-27**|**EigeNet: Geometry-Informed Multi-Modal Learning for Few-shot Novel View RIR Prediction**|Chong Jing et.al.|[2605.28101](http://arxiv.org/abs/2605.28101)|null|
 |**2026-05-26**|**NF-TrackLLM: Joint Prediction of UAV Trajectory and Near-Field Beam for LAE XL-MIMO Systems**|Qianfan Lu et.al.|[2605.26928](http://arxiv.org/abs/2605.26928)|null|
 
-<p align=right>(<a href=#updated-on-20261211>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
