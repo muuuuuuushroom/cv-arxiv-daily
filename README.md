@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.15
+## Updated on 2026.12.21
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -23,6 +23,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**CaRP: Confidence and Reliability in Parsing**|Morgan Fung et.al.|[2612.31361](http://arxiv.org/abs/2612.31361)|null|
+|**2026-12-18**|**AuroRUA: Training VLMs into Open-Source Robot-Use Agents with Reflective Fine-Tuning**|Rui Li et.al.|[2612.31345](http://arxiv.org/abs/2612.31345)|null|
+|**2026-12-18**|**SOLO: Self-Supervised On-Policy RL from Offline Agent Interactions**|Ethan Mendes et.al.|[2612.31328](http://arxiv.org/abs/2612.31328)|null|
+|**2026-12-18**|**QuotaAccept: Exact and Optimal Sequential Verification for Multi-Candidate Speculative Decoding**|Zhi-Kai Chen et.al.|[2612.31275](http://arxiv.org/abs/2612.31275)|null|
+|**2026-12-18**|**Whose Motion Is It? Learning Motion-Source Attribution in Vision-Language Models**|Yao Fu et.al.|[2612.31264](http://arxiv.org/abs/2612.31264)|null|
+|**2026-12-18**|**LARVAE: Lightweight Aligned Residual Variational Autoencoders**|Levon Papikyan et.al.|[2612.31244](http://arxiv.org/abs/2612.31244)|null|
+|**2026-12-18**|**Refusal Does Not Reliably Generalize When Models Are Embodied**|Christopher Leet et.al.|[2612.31228](http://arxiv.org/abs/2612.31228)|null|
+|**2026-12-18**|**LLM as a Privacy Agent: Investigating Interdependent Privacy Decisions**|Wesley H. Kwan et.al.|[2612.31206](http://arxiv.org/abs/2612.31206)|null|
+|**2026-12-18**|**Easy Scaling with Batched Transformers**|Yuhang Zhou et.al.|[2612.31170](http://arxiv.org/abs/2612.31170)|null|
+|**2026-12-18**|**Thaw: A Continuous-Time World for Cooperative AI Research**|Jeffrey Kent et.al.|[2612.31169](http://arxiv.org/abs/2612.31169)|null|
 |**2026-12-10**|**MI-MMSearch: Multi-Image Vision Centric Benchmark for Multimodal Agentic Search**|Kartik Narayan et.al.|[2612.17347](http://arxiv.org/abs/2612.17347)|null|
 |**2026-12-10**|**Code as Pixels: Language Model Programs for Better Image Diffusion**|Hongyang Du et.al.|[2612.17346](http://arxiv.org/abs/2612.17346)|null|
 |**2026-12-10**|**Mini-Frontier-Lab: Can Agents Automate AI Research and Train Language Models from Scratch?**|Jiacheng Zhu et.al.|[2612.17333](http://arxiv.org/abs/2612.17333)|null|
@@ -369,12 +379,22 @@
 |**2026-06-12**|**Abstracting Cross-Domain Action Sequences into Interpretable Workflows**|Gaurav Verma et.al.|[2606.14654](http://arxiv.org/abs/2606.14654)|null|
 |**2026-06-12**|**When Good Verifiers Go Bad: Self-Improving VLMs Can Regress on New Tasks**|Jianzhe Lin et.al.|[2606.14629](http://arxiv.org/abs/2606.14629)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Agent
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-18**|**Can Misalignment Spiral out of Control in AI Agent Teams?**|Maria-Florina Balcan et.al.|[2612.31309](http://arxiv.org/abs/2612.31309)|null|
+|**2026-12-18**|**PrimePCB: Can Autonomous Agents Achieve Physical Design Closure for Circuit Boards?**|Shangxu Ren et.al.|[2612.31262](http://arxiv.org/abs/2612.31262)|null|
+|**2026-12-18**|**From Vague to Precise: Natural Language Policy Disambiguation via Schema-Grounded Exploration**|Wanyu Du et.al.|[2612.31243](http://arxiv.org/abs/2612.31243)|null|
+|**2026-12-18**|**Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers**|Ruihua Luo et.al.|[2612.31191](http://arxiv.org/abs/2612.31191)|null|
+|**2026-12-18**|**Reveal Only What Is Needed: A Consent Gateway for Sharing Financial Data with AI Agents in Open Finance**|Sabiyur Rahman Abdul Sathar et.al.|[2612.31188](http://arxiv.org/abs/2612.31188)|null|
+|**2026-12-18**|**Converging Evidence for AI's Role in Reshaping Empirical Research Practices**|Manuel Tonneau et.al.|[2612.31175](http://arxiv.org/abs/2612.31175)|null|
+|**2026-12-18**|**POUNCE: a pure-Rust solver for nonlinear, linear, quadratic and complementarity-constrained optimization**|John R. Kitchin et.al.|[2612.31070](http://arxiv.org/abs/2612.31070)|null|
+|**2026-12-18**|**ReFactor: Reflection-Augmented Agentic Video Generation**|Hohei Chan et.al.|[2612.30972](http://arxiv.org/abs/2612.30972)|null|
+|**2026-12-18**|**Building AI Agents for Nonstationary Environments in Finance and Beyond**|Irene Aldridge et.al.|[2612.30728](http://arxiv.org/abs/2612.30728)|null|
+|**2026-12-18**|**Information-Enhanced Stackelberg Security Games: A Quantitative Information Flow Approach**|Pasquale Malacaria et.al.|[2612.30606](http://arxiv.org/abs/2612.30606)|null|
 |**2026-12-10**|**ATLAS: Agentic ASR Tuning for Research Labor Scaling**|Masao Someki et.al.|[2612.17287](http://arxiv.org/abs/2612.17287)|null|
 |**2026-12-10**|**How AI Agents Refactor, and How We Perceive It**|Eman Abdullah AlOmar et.al.|[2612.17282](http://arxiv.org/abs/2612.17282)|null|
 |**2026-12-10**|**Intervened partial replay for multi-turn agent trajectory repair**|Hanav Modasiya et.al.|[2612.17271](http://arxiv.org/abs/2612.17271)|null|
@@ -716,14 +736,14 @@
 |**2026-06-12**|**Same-Origin Policy for Agentic Browsers**|Xilong Wang et.al.|[2606.14027](http://arxiv.org/abs/2606.14027)|**[link](https://github.com/wxl-lxw/BrowserOS-SOPGuard)**|
 |**2026-06-11**|**Minim: Privacy-Aware Minimal View for Agents via Trusted Local Sanitization**|Hexuan Yu et.al.|[2606.13949](http://arxiv.org/abs/2606.13949)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Counting
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
 |**2026-12-10**|**DirectCrowd: Direct Clean-Target Prediction with Conditional Diffusion for Crowd Density Forecasting**|Miaogen Ling et.al.|[2612.16686](http://arxiv.org/abs/2612.16686)|null|
-|**2026-11-24**|**LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting**|Adriano D'Alessandro et.al.|[2611.33344](http://arxiv.org/abs/2611.33344)|null|
+|**2026-12-11**|**LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting**|Adriano D'Alessandro et.al.|[2611.33344](http://arxiv.org/abs/2611.33344)|null|
 |**2026-10-28**|**CrowdCC: Jointly Benchmarking Corruption Robustness and Deployment Quantization in Crowd Counting**|S Mahmudul Hasan et.al.|[2610.36340](http://arxiv.org/abs/2610.36340)|null|
 |**2026-10-28**|**AnyGameRenderer: Entity-Consistent Generative Rendering Across Games and an Entity-Level Benchmark**|Ruicong Liu et.al.|[2610.31466](http://arxiv.org/abs/2610.31466)|null|
 |**2026-10-08**|**CrowdH-Edit: Reference-Guided Instruction-Based Synthetic Hajj Crowd Image Generation for Crowd Counting**|Amirah F. Alshammari et.al.|[2610.23945](http://arxiv.org/abs/2610.23945)|null|
@@ -748,13 +768,14 @@
 |**2026-03-25**|**Generative Adversarial Perturbations with Cross-paradigm Transferability on Localized Crowd Counting**|Alabi Mehzabin Anisha et.al.|[2603.24821](http://arxiv.org/abs/2603.24821)|null|
 |**2026-03-31**|**Granular Ball Guided Stable Latent Domain Discovery for Domain-General Crowd Counting**|Fan Chen et.al.|[2603.24106](http://arxiv.org/abs/2603.24106)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## VTON
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
-|**2026-12-10**|**TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video**|Xiangyu Sai et.al.|[2612.16588](http://arxiv.org/abs/2612.16588)|null|
+|**2026-12-15**|**ReliMVTON: Multi-View Virtual Try-On via Target-Conditioned View Reliability**|Quyen Nguyen Duc et.al.|[2612.23853](http://arxiv.org/abs/2612.23853)|null|
+|**2026-12-11**|**TesserOn: Synchronized Multi-View Video Virtual Try-On from a Single Video**|Xiangyu Sai et.al.|[2612.16588](http://arxiv.org/abs/2612.16588)|null|
 |**2026-12-09**|**Morph-VTON: Morphology-aware Virtual Try-on for Individualized Garment Adaptation**|Tongze Wang et.al.|[2612.14561](http://arxiv.org/abs/2612.14561)|null|
 |**2026-12-08**|**WearAct: Streaming, High-Quality and Interactive Video Virtual Try-On**|Mengting Chen et.al.|[2612.13700](http://arxiv.org/abs/2612.13700)|null|
 |**2026-12-04**|**SFD: Scoring Fidelity to Detail in Modern VTONs**|Link Shao et.al.|[2612.08249](http://arxiv.org/abs/2612.08249)|null|
@@ -813,12 +834,15 @@
 |**2026-05-02**|**SIFT-VTON: Geometric Correspondence Supervision on Cross-Attention for Virtual Try-On**|Kosuke Takemoto et.al.|[2605.01296](http://arxiv.org/abs/2605.01296)|null|
 |**2026-04-30**|**TripVVT: A Large-Scale Triplet Dataset and a Coarse-Mask Baseline for In-the-Wild Video Virtual Try-On**|Dingbao Shao et.al.|[2604.27958](http://arxiv.org/abs/2604.27958)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 ## Multi-modal
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-17**|**Seek Before Fusion: Adaptive Thermal Retrieval for Unaligned RGB-T Salient Object Detection**|Kunpeng Wang et.al.|[2612.28143](http://arxiv.org/abs/2612.28143)|null|
+|**2026-12-17**|**Generalizing Multi-Modal Learning with Causal Complete Cause Discovery**|Jingyao Wang et.al.|[2612.27757](http://arxiv.org/abs/2612.27757)|null|
+|**2026-12-12**|**FlexVAD: Flexible Video Anomaly Detection with a Mixture of Anomaly Experts**|Xiaohao Peng et.al.|[2612.19716](http://arxiv.org/abs/2612.19716)|null|
 |**2026-12-01**|**Adapting Foundation Models for Lesion-Aware Retrieval in 3D Neuroimaging**|Simon Lécluse et.al.|[2612.02201](http://arxiv.org/abs/2612.02201)|null|
 |**2026-11-30**|**Two Views, One Fix: Multi-Modal Learning for Automated Vulnerability Repair**|Noah Frontzkowski et.al.|[2611.40698](http://arxiv.org/abs/2611.40698)|null|
 |**2026-11-28**|**GapAttack: Beyond Target Alignment in Multi-Modal Adversarial Attacks**|Maitreya Sawai et.al.|[2611.39045](http://arxiv.org/abs/2611.39045)|null|
@@ -895,7 +919,7 @@
 |**2026-05-27**|**EigeNet: Geometry-Informed Multi-Modal Learning for Few-shot Novel View RIR Prediction**|Chong Jing et.al.|[2605.28101](http://arxiv.org/abs/2605.28101)|null|
 |**2026-05-26**|**NF-TrackLLM: Joint Prediction of UAV Trajectory and Near-Field Beam for LAE XL-MIMO Systems**|Qianfan Lu et.al.|[2605.26928](http://arxiv.org/abs/2605.26928)|null|
 
-<p align=right>(<a href=#updated-on-20261215>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261221>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
