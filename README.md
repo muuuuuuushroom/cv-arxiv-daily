@@ -3,7 +3,7 @@
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.28
+## Updated on 2026.12.31
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -23,6 +23,16 @@
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Steering and certified editing with nearest prototypes**|Akshay Balsubramani et.al.|[2612.49148](http://arxiv.org/abs/2612.49148)|null|
+|**2026-12-30**|**Agentic exploration of topological quantum matter**|Qicheng Tang et.al.|[2612.49146](http://arxiv.org/abs/2612.49146)|null|
+|**2026-12-30**|**Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models**|Tongyao Zhu et.al.|[2612.49111](http://arxiv.org/abs/2612.49111)|null|
+|**2026-12-30**|**Learning When to Forget at Long Contexts**|Jatin Prakash et.al.|[2612.49109](http://arxiv.org/abs/2612.49109)|null|
+|**2026-12-30**|**When a Load-Balancing Loss Rewards Dead Experts: Sharp Global Geometry of Switch Routing**|Kehan Liu et.al.|[2612.49105](http://arxiv.org/abs/2612.49105)|null|
+|**2026-12-30**|**RestoreJev: Learning Agentic Image Restoration with System One Decisions**|Song Fei et.al.|[2612.49100](http://arxiv.org/abs/2612.49100)|null|
+|**2026-12-30**|**Cooked Data, Clean Report: Language Models Vouch for Fabricated Research Results**|Zhen Yang et.al.|[2612.49090](http://arxiv.org/abs/2612.49090)|null|
+|**2026-12-30**|**Meta-Rubrics: Learning to Discover Rubrics at Deployment for Efficient Task Adaptation**|Anikait Singh et.al.|[2612.49083](http://arxiv.org/abs/2612.49083)|null|
+|**2026-12-30**|**CD-Spec: Lossless Cross-Block Self-Speculative Decoding for Continuous Diffusion Language Models**|Keyi Li et.al.|[2612.49068](http://arxiv.org/abs/2612.49068)|null|
+|**2026-12-30**|**Concept Trajectories for Auditing Undesirable Behavior in Long-Form Generation**|Xuemin Yu et.al.|[2612.49062](http://arxiv.org/abs/2612.49062)|null|
 |**2026-12-24**|**One Native MLLM to Unify Streaming Spatial Reasoning and Reconstruction**|Yiran Guan et.al.|[2612.41456](http://arxiv.org/abs/2612.41456)|**[link](https://github.com/H-EmbodVis/Uspace)**|
 |**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|**[link](https://github.com/AgentExams/RSIBench)**|
 |**2026-12-24**|**Strongly Language-Centric Causal World Models**|Shengqu Cai et.al.|[2612.41447](http://arxiv.org/abs/2612.41447)|null|
@@ -389,12 +399,22 @@
 |**2026-06-12**|**Abstracting Cross-Domain Action Sequences into Interpretable Workflows**|Gaurav Verma et.al.|[2606.14654](http://arxiv.org/abs/2606.14654)|null|
 |**2026-06-12**|**When Good Verifiers Go Bad: Self-Improving VLMs Can Regress on New Tasks**|Jianzhe Lin et.al.|[2606.14629](http://arxiv.org/abs/2606.14629)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Agent
 
 |Publish Date|Title|Authors|PDF|Code|
 |---|---|---|---|---|
+|**2026-12-30**|**Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions**|Zihan Chen et.al.|[2612.49042](http://arxiv.org/abs/2612.49042)|null|
+|**2026-12-30**|**Omni Agents' Last Exam**|Jiahao Wang et.al.|[2612.48994](http://arxiv.org/abs/2612.48994)|null|
+|**2026-12-30**|**AI Agents Replacing Human Players: Application in Game Balancing**|Carlos J. Costa et.al.|[2612.48927](http://arxiv.org/abs/2612.48927)|null|
+|**2026-12-30**|**FidOpt: A frictionless research exchange for biomedical imaging**|Valentin Boussot et.al.|[2612.48856](http://arxiv.org/abs/2612.48856)|null|
+|**2026-12-30**|**Self-evolving AI agents acquire and transfer experimental know-how**|Kailu Zhou et.al.|[2612.48797](http://arxiv.org/abs/2612.48797)|null|
+|**2026-12-30**|**Scaling Laws for Evaluation Ambiguity in AI Control**|Cheng-You Ho et.al.|[2612.48776](http://arxiv.org/abs/2612.48776)|null|
+|**2026-12-30**|**Replay-Consistent Is Not Correct: A Case Study and a Ground-Truth Test for Decision-Certificate Verifiers**|Shivam Akhauri et.al.|[2612.48620](http://arxiv.org/abs/2612.48620)|null|
+|**2026-12-30**|**Task-Bound, Claim-Rich Authentication for Agent-to-Agent Communication**|Debora Comparin et.al.|[2612.48473](http://arxiv.org/abs/2612.48473)|null|
+|**2026-12-30**|**MICAR-bench: Multi-scenario Intelligent Cockpit Agent Reasoning Benchmark**|Xingqun Li et.al.|[2612.48363](http://arxiv.org/abs/2612.48363)|null|
+|**2026-12-30**|**ChemScientistBench: can AI agents work as computational chemists?**|Fangyuan Li et.al.|[2612.48285](http://arxiv.org/abs/2612.48285)|null|
 |**2026-12-24**|**RSIBench: Can AI Agents Improve Their Own Harnesses?**|Yuxuan Zhang et.al.|[2612.41450](http://arxiv.org/abs/2612.41450)|null|
 |**2026-12-24**|**Finite Groups have no Nontrivial Periodic Automorphism Towers**|Hazel Mak et.al.|[2612.41408](http://arxiv.org/abs/2612.41408)|null|
 |**2026-12-24**|**When Can a Disconnected Agent Act? Budgeted Policy Leases and Safe Abstention Under Stale State**|Muralidhar Kurni et.al.|[2612.41317](http://arxiv.org/abs/2612.41317)|null|
@@ -756,7 +776,7 @@
 |**2026-06-12**|**Same-Origin Policy for Agentic Browsers**|Xilong Wang et.al.|[2606.14027](http://arxiv.org/abs/2606.14027)|**[link](https://github.com/wxl-lxw/BrowserOS-SOPGuard)**|
 |**2026-06-11**|**Minim: Privacy-Aware Minimal View for Agents via Trusted Local Sanitization**|Hexuan Yu et.al.|[2606.13949](http://arxiv.org/abs/2606.13949)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Counting
 
@@ -788,7 +808,7 @@
 |**2026-03-25**|**Generative Adversarial Perturbations with Cross-paradigm Transferability on Localized Crowd Counting**|Alabi Mehzabin Anisha et.al.|[2603.24821](http://arxiv.org/abs/2603.24821)|**[link](https://github.com/simurgh7/CrowdGen)**|
 |**2026-03-31**|**Granular Ball Guided Stable Latent Domain Discovery for Domain-General Crowd Counting**|Fan Chen et.al.|[2603.24106](http://arxiv.org/abs/2603.24106)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## VTON
 
@@ -855,7 +875,7 @@
 |**2026-05-02**|**SIFT-VTON: Geometric Correspondence Supervision on Cross-Attention for Virtual Try-On**|Kosuke Takemoto et.al.|[2605.01296](http://arxiv.org/abs/2605.01296)|null|
 |**2026-04-30**|**TripVVT: A Large-Scale Triplet Dataset and a Coarse-Mask Baseline for In-the-Wild Video Virtual Try-On**|Dingbao Shao et.al.|[2604.27958](http://arxiv.org/abs/2604.27958)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 ## Multi-modal
 
@@ -940,7 +960,7 @@
 |**2026-05-27**|**EigeNet: Geometry-Informed Multi-Modal Learning for Few-shot Novel View RIR Prediction**|Chong Jing et.al.|[2605.28101](http://arxiv.org/abs/2605.28101)|null|
 |**2026-05-26**|**NF-TrackLLM: Joint Prediction of UAV Trajectory and Near-Field Beam for LAE XL-MIMO Systems**|Qianfan Lu et.al.|[2605.26928](http://arxiv.org/abs/2605.26928)|null|
 
-<p align=right>(<a href=#updated-on-20261228>back to top</a>)</p>
+<p align=right>(<a href=#updated-on-20261231>back to top</a>)</p>
 
 [contributors-shield]: https://img.shields.io/github/contributors/Vincentqyw/cv-arxiv-daily.svg?style=for-the-badge
 [contributors-url]: https://github.com/Vincentqyw/cv-arxiv-daily/graphs/contributors
