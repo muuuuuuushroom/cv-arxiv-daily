@@ -7,7 +7,7 @@ layout: default
 [![Stargazers][stars-shield]][stars-url]
 [![Issues][issues-shield]][issues-url]
 
-## Updated on 2026.12.31
+## Updated on 2027.01.01
 > Usage instructions: [here](./docs/README.md#usage)
 
 > This page is modified from [here](https://github.com/Vincentqyw/cv-arxiv-daily)
@@ -314,6 +314,7 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Few-Shot and Class-Agnostic Object Counting: A Mechanism-Driven Survey toward Reliable Open-World Numerical Perception**|Gang Lyu et.al.|[2612.49900](http://arxiv.org/abs/2612.49900)|null|
 |**2026-12-10**|**DirectCrowd: Direct Clean-Target Prediction with Conditional Diffusion for Crowd Density Forecasting**|Miaogen Ling et.al.|[2612.16686](http://arxiv.org/abs/2612.16686)|null|
 |**2026-12-11**|**LGCount: Layout-Guided Diffusion for Zero-Shot Object Counting**|Adriano D'Alessandro et.al.|[2611.33344](http://arxiv.org/abs/2611.33344)|null|
 |**2026-10-28**|**CrowdCC: Jointly Benchmarking Corruption Robustness and Deployment Quantization in Crowd Counting**|S Mahmudul Hasan et.al.|[2610.36340](http://arxiv.org/abs/2610.36340)|null|
@@ -1467,6 +1468,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Silent Influence: How Minimal Inter-Agent Context Shapes LLM Behavior**|Samarth Raina et.al.|[2612.51184](http://arxiv.org/abs/2612.51184)|null|
+|**2026-12-31**|**Cross-solver multibody modelling and verification with language-model agents**|Zhilu Qi et.al.|[2612.51172](http://arxiv.org/abs/2612.51172)|null|
+|**2026-12-31**|**Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach**|Ruiyang Huang et.al.|[2612.51150](http://arxiv.org/abs/2612.51150)|null|
+|**2026-12-31**|**Understanding State Tracking in Multimodal LLMs: A Study of Final-State Sufficiency in Graph Reasoning**|Zixiang Xu et.al.|[2612.51117](http://arxiv.org/abs/2612.51117)|**[link](https://github.com/xzx34/State-Tracking-MLLM)**|
+|**2026-12-31**|**Forgetting Is the Easy Part: What Continual Learning Actually Requires, from Corrections to Shared Memory**|Oliver Zahn et.al.|[2612.51103](http://arxiv.org/abs/2612.51103)|null|
+|**2026-12-31**|**Deductive Numerics: Mathematical Reasoning as a Computational Resource**|Michael Feischl et.al.|[2612.51102](http://arxiv.org/abs/2612.51102)|null|
+|**2026-12-31**|**Understanding the Principles and Techniques of Efficient LLM Inference**|Zhenyu Wang et.al.|[2612.51084](http://arxiv.org/abs/2612.51084)|null|
+|**2026-12-31**|**The Weight of Intelligence: How Many Experts Does a Robot Need?**|Zaijia Yang et.al.|[2612.51082](http://arxiv.org/abs/2612.51082)|null|
+|**2026-12-31**|**TANDEM: An MLLM-Guided Policy for Tactile-Informed Manipulation Beyond Demonstrations**|Chang Su et.al.|[2612.51071](http://arxiv.org/abs/2612.51071)|null|
+|**2026-12-31**|**Sharp energy estimates for the elastic confinement problem**|Sergio Conti et.al.|[2612.51065](http://arxiv.org/abs/2612.51065)|null|
 |**2026-12-30**|**Steering and certified editing with nearest prototypes**|Akshay Balsubramani et.al.|[2612.49148](http://arxiv.org/abs/2612.49148)|null|
 |**2026-12-30**|**Agentic exploration of topological quantum matter**|Qicheng Tang et.al.|[2612.49146](http://arxiv.org/abs/2612.49146)|null|
 |**2026-12-30**|**Shared Weights, Uneven Forgetting: Unlearning in Looped Language Models**|Tongyao Zhu et.al.|[2612.49111](http://arxiv.org/abs/2612.49111)|null|
@@ -1847,6 +1858,16 @@ layout: default
 
 | Publish Date | Title | Authors | PDF | Code |
 |:---------|:-----------------------|:---------|:------|:------|
+|**2026-12-31**|**Can We Catch Silent Handoff Failures in Agent Teams Before Code Exists? A Metamorphic Testing Approach**|Ruiyang Huang et.al.|[2612.51150](http://arxiv.org/abs/2612.51150)|null|
+|**2026-12-31**|**A Statistical Framework for Systemic Knowledge Collapse in Human and AI Collectives**|Hung-Nghiep Tran et.al.|[2612.51111](http://arxiv.org/abs/2612.51111)|null|
+|**2026-12-31**|**PersonalOSWorld: Benchmarking Persistent Personal Agents in Real Computer Environments**|Zheng Jiang et.al.|[2612.51073](http://arxiv.org/abs/2612.51073)|null|
+|**2026-12-31**|**Peacodec: Automatic Compressor Discovery with AI**|Dongyin Hu et.al.|[2612.51042](http://arxiv.org/abs/2612.51042)|null|
+|**2026-12-31**|**On-the-go Personalization in Low-Vision AR Headsets with AI Agents**|Hrishikesh Haritas et.al.|[2612.50993](http://arxiv.org/abs/2612.50993)|null|
+|**2026-12-31**|**Capabilities and limits of AI agents in optical research**|Wenhao Li et.al.|[2612.50918](http://arxiv.org/abs/2612.50918)|null|
+|**2026-12-31**|**Reusable skills for EEG analysis with AI agents**|Dengzhe Hou et.al.|[2612.50781](http://arxiv.org/abs/2612.50781)|null|
+|**2026-12-31**|**The Analyst | XPS: a program for the analysis of X-ray photoelectron spectra by people and AI agents**|Markus Valtiner et.al.|[2612.50572](http://arxiv.org/abs/2612.50572)|null|
+|**2026-12-31**|**FlemingBench: How Many Scientific Discoveries Are Our AI Agents Missing?**|Yiru Dong et.al.|[2612.50532](http://arxiv.org/abs/2612.50532)|null|
+|**2026-12-31**|**Paper In, Proof Out: Near-Automatic Verification of Distributed Systems Proofs**|Afonso Tinoco et.al.|[2612.50512](http://arxiv.org/abs/2612.50512)|null|
 |**2026-12-30**|**Asking or Confirming? How People and Simulated Users Answer AI Agents' Clarifying Questions**|Zihan Chen et.al.|[2612.49042](http://arxiv.org/abs/2612.49042)|null|
 |**2026-12-30**|**Omni Agents' Last Exam**|Jiahao Wang et.al.|[2612.48994](http://arxiv.org/abs/2612.48994)|null|
 |**2026-12-30**|**AI Agents Replacing Human Players: Application in Game Balancing**|Carlos J. Costa et.al.|[2612.48927](http://arxiv.org/abs/2612.48927)|null|
